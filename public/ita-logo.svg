@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="ita-orb-bg" cx="28%" cy="20%" r="82%">
+      <stop offset="0%" stop-color="#1d2b4a" />
+      <stop offset="45%" stop-color="#0b101d" />
+      <stop offset="100%" stop-color="#05060b" />
+    </radialGradient>
+    <radialGradient id="ita-sheen" cx="26%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ita-orb-rim" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.95" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="ita-grad-i" x1="15" y1="16" x2="24" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="ita-grad-t" x1="21" y1="19" x2="36" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <linearGradient id="ita-grad-a" x1="33" y1="22" x2="51" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0abfc" />
+      <stop offset="45%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Liquid Glass Orb (no dated hard oval) -->
+  <circle cx="32" cy="32" r="30" fill="url(#ita-orb-bg)" stroke="url(#ita-orb-rim)" stroke-width="1.5" />
+  <circle cx="32" cy="32" r="29.2" fill="url(#ita-sheen)" />
+  <circle cx="32" cy="32" r="27.6" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.75" />
+
+  <!-- LAYER 1 (Back-Left): Sleek Architectural I -->
+  <g id="ita-layer-i">
+    <path
+      d="M15.2 16.5H24.4V20.2H21.8V40.8H24.4V44.5H15.2V40.8H17.8V20.2H15.2V16.5Z"
+      fill="url(#ita-grad-i)"
+    />
+  </g>
+
+  <!-- LAYER 2 (Middle-Center): Interlocking T -->
+  <g id="ita-layer-t">
+    <path
+      d="M21 19H41.4V22.9H33.2V47.5H29V22.9H21V19Z"
+      fill="#070a12"
+      stroke="#070a12"
+      stroke-width="2.4"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M21 19H41.4V22.9H33.2V47.5H29V22.9H21V19Z"
+      fill="url(#ita-grad-t)"
+    />
+  </g>
+
+  <!-- LAYER 3 (Front-Right): Interlocking Geometric A -->
+  <g id="ita-layer-a">
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M39.5 21.6H43.5L51.2 47.5H47L45.1 41.3H37.9L36 47.5H31.8L39.5 21.6ZM44 37.6L41.5 28.1L39 37.6H44Z"
+      fill="#070a12"
+      stroke="#070a12"
+      stroke-width="2.4"
+      stroke-linejoin="round"
+    />
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M39.5 21.6H43.5L51.2 47.5H47L45.1 41.3H37.9L36 47.5H31.8L39.5 21.6ZM44 37.6L41.5 28.1L39 37.6H44Z"
+      fill="url(#ita-grad-a)"
+    />
+  </g>
+</svg>

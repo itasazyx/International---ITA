@@ -1,0 +1,11 @@
+[
+  {
+    "id": "6441ebda-11bc-4261-bf99-eae13f6bbf8f",
+    "name": "itasa",
+    "email": "kioitasa@gmail.com",
+    "purpose": "ready-made",
+    "passwordHash": "ed9384e7d69b9cc021a03f5f1149fd87a20f1c2a810d050bb7c467eaf764107b3da9501d0ec15aebac95033aafb8d67a68e8981359b923b7431e6a14de6dbabd",
+    "passwordSalt": "12035a95d6161efcefbbbec1e136a9a5",
+    "createdAt": "2026-12-17T12:44:46.852Z"
+  }
+]
